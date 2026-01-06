@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chat App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-container">
+  <div class="chat-header">Chat App</div>
+
+  <div id="messages" class="chat-messages"></div>
+  <div id="typing" class="typing"></div>
+
+  <div class="chat-input">
+    <input id="messageInput" placeholder="Type a message" />
+    <input type="file" id="imageInput">
+    <button id="sendBtn">Send</button>
+  </div>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+</body>
+</html>
