@@ -12,5 +12,17 @@
     "mongoose": "^8.20.4",
     "multer": "^1.4.5-lts.1",
     "socket.io": "^4.8.3"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shaiksameera2327/realtime-chat-sameera.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shaiksameera2327/realtime-chat-sameera/issues"
+  },
+  "homepage": "https://github.com/shaiksameera2327/realtime-chat-sameera#readme"
 }

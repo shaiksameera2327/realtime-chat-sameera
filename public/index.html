@@ -1,21 +1,38 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Chat App</title>
+  <title>Chatter App</title>
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <div class="chat-container">
-  <div class="chat-header">Chat App</div>
+  <div class="chat-header">💬 CHATTER APP</div>
+  <div id="onlineUsers" class="online"></div>
 
   <div id="messages" class="chat-messages"></div>
-  <div id="typing" class="typing"></div>
+
+  <!-- Emoji Picker -->
+  <div id="emojiPicker" class="emoji-picker hidden">
+    <span>😀</span><span>😁</span><span>😂</span><span>🤣</span>
+    <span>😍</span><span>😘</span><span>😜</span><span>😭</span>
+    <span>👍</span><span>👏</span><span>🔥</span><span>❤️</span>
+  </div>
+
+  <div id="preview" class="preview"></div>
 
   <div class="chat-input">
-    <input id="messageInput" placeholder="Type a message" />
-    <input type="file" id="imageInput">
-    <button id="sendBtn">Send</button>
+    <button id="emojiBtn"><i class="fa-regular fa-face-smile"></i></button>
+    <button id="cameraBtn"><i class="fa-solid fa-camera"></i></button>
+
+    <input id="messageInput" placeholder="Type a message..." />
+
+    <button id="recordBtn"><i class="fa-solid fa-microphone"></i></button>
+    <button id="sendBtn"><i class="fa-solid fa-paper-plane"></i></button>
   </div>
 </div>
 
